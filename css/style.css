@@ -1,0 +1,35 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #fff0e6;
+}
+
+h1 {
+    background: #e87545;
+    color: white;
+    padding: 20px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 150px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px #aaa;
+}
+
+button {
+    background: #e87545;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
